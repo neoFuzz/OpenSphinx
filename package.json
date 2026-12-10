@@ -11,6 +11,9 @@
     "dependencies":  {
                          "dotenv":  "^17.2.3"
                      },
+    "overrides":  {
+                      "tar@<8.1.6":  "8.1.6"
+                  },
     "scripts":  {
                     "generate-docs":  "typedoc --options typedoc.json"
                 },
